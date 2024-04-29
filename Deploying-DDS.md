@@ -1,3 +1,3 @@
-## Deploying DDS for Development
+## Development
 
-## Deploying DDS for Production
+## Production
