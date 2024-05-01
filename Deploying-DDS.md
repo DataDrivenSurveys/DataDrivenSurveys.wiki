@@ -4,8 +4,8 @@ The DataDrivenSurveys project is deployed using Docker.
 
 It comes with configurations for two types of deployment:
 
-1. [Development](##-Development)
-2. [Production](##-Production)
+1. [Development](https://github.com/DataDrivenSurveys/DataDrivenSurveys/wiki/Deploying-DDS#development-deployment)
+2. [Production](https://github.com/DataDrivenSurveys/DataDrivenSurveys/wiki/Deploying-DDS#production-deployment)
 
 Development deployment is configured with hot-loading, so it would allow you to interact with the live system and see the changes that you're making in real-time.
 It only runs locally on your computer.
@@ -30,23 +30,23 @@ git clone https://github.com/DataDrivenSurveys/DataDrivenSurveys.git
 cd DataDrivenSurveys
 ```
 
-2. Create the required environment file:
+2. [Optional] If you want override any of the default production variables, create a `.env.deveploment` file in `ddsurveys/`:
 
 ```bash
 touch ddsurveys/.env.development.local
 ```
 
-3. Add an alphanumeric string like `abcd0123456789efg` for `JWT_SECRET_KEY` in the `ddsurveys/.env.development.local` file:
+Then you can override any of the values set in `ddsurveys/.env.development` by redeclaring them in `ddsurveys/.env.development.local`.
+**Do not** add your `.env.*.local` files to git!
 
-```ini
-JWT_SECRET_KEY="abcd0123456789"
-```
-
-4. Build the docker containers:
+3. Build the docker containers and run them:
 
 ```bash
 docker-compose -f docker-compose.dev.yml up --build
 ```
+
+After they are built and run, you can stop the docker by pressing `Ctrl+C` in your terminal.
+They can then be started via the Docker GUI or via the terminal.
 
 
 ## Production Deployment
