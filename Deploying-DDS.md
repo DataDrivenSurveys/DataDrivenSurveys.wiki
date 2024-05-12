@@ -88,7 +88,7 @@ To fork the DataDrivenSurveys project, go to the repository page: <https://githu
 
 Then click on `Fork` (a GitHub account is required to do this).
 
-#### Configuring the Workflow
+#### 2. Configuring the Workflow
 
 The workflow deployment configuration is done by setting several GitHub secrets variables.
 
@@ -141,7 +141,7 @@ If you have terminal ssh access you can run this command on your local machine:
 cat .ssh/key_name.pub | ssh admin@www.datadrivensurvey.com 'cat >> .ssh/authorized_keys'
 ```
 
-#### Running the Workflow
+#### 3. Running the Workflow
 
 This workflow is started manually by going to:
 
