@@ -1,3 +1,4 @@
+# Adding new data providers
 
 There are two main ways to add new DataProviders:
 

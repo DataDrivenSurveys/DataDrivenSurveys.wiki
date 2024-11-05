@@ -1,3 +1,5 @@
+# DataDrivenSurveys wiki
+
 Welcome to the DataDrivenSurveys wiki!
 
 This wiki has tutorials and guides for doing all core tasks related to the project.
