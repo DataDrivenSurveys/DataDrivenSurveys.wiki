@@ -20,9 +20,10 @@ To deploy DDS for development you need to clone the repository, configure two en
 
 Required software to deploy/run the project:
 
-- `uv`. Installation instructions: [https://docs.astral.sh/uv/getting-started/installation/](https://docs.astral.sh/uv/getting-started/installation/)
-- `git`. Installation instructions: [https://git-scm.com/downloads](https://git-scm.com/downloads)
-- `docker`. Installation instructions: [https://docs.docker.com/engine/install/](https://docs.docker.com/engine/install/)
+- `git`: For code version control. Installation instructions: [https://git-scm.com/downloads](https://git-scm.com/downloads)
+- `node`: For working on the `frontend`. Install instructions: [https://nodejs.org/en/download/prebuilt-installer/current](https://nodejs.org/en/download/prebuilt-installer/current)
+- `uv`: For python project management of the `ddsurveys` module. Installation instructions: [https://docs.astral.sh/uv/getting-started/installation/](https://docs.astral.sh/uv/getting-started/installation/)
+- `docker`: For development and production deployment. Installation instructions: [https://docs.docker.com/engine/install/](https://docs.docker.com/engine/install/)
 
 ### Step-by-step instructions
 
