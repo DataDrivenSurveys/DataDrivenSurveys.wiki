@@ -59,7 +59,7 @@ docker compose -f compose.dev.yml up --build -d
 
 You can start/stop via the Docker GUI or via the terminal.
 
-***
+---
 
 ## Production Deployment
 
@@ -142,7 +142,7 @@ ssh-keygen -t ed25519 -a 200 -C "no-reply@www.datadrivensurvey.com"
 
 Current approach is to use a passphrase for the private key. The passphrase is stored as a secret in the GitHub repository. Please note that other popular SSH-CSP GitHub action, such as `webfactory/ssh-agent`, don't support the passphrase.
 
-The private key content should be stored as a secret "SERVER_SSH_KEY" in the GitHub repository. Make sure to remove any tailing newlines from the private key content.  
+The private key content should be stored as a secret "SERVER_SSH_KEY" in the GitHub repository. Make sure to remove any tailing newlines from the private key content.
 
 The public key content is stored in the file "~/.ssh/authorized_keys" on the server.
 
@@ -166,3 +166,19 @@ The project can be deployed manually by:
 2. Configuring the firewall to allow HTTP and HTTPS traffic to reach docker.
 3. Configuring the `frontend/.production.env.local` and `ddsurveys/.production.env.local` files.
 4. Building and running the docker images.
+
+### Deployment via `deploy.sh`
+
+The project deployment can be automated using the `deploy.sh` script.
+You need to make a copy of the `.env.deployment` called `.env.deployment.local`:
+
+```sh
+cp .env.deployment.local
+```
+
+Then you can fill out the values in the `.env.deployment.local` file.
+After that run `deploy.sh` using `bash`:
+
+```bash
+bash ./deploy.sh
+```
